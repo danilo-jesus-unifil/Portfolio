@@ -1,16 +1,24 @@
 
+:root{
+    --preto-escuro: rgb(15, 15, 15);
+    --escuro: rgb(20, 20, 20);
+    --branco: rgb(190, 190, 190);
+    --v: red;
+    --p:rgb(6, 6, 6);
+}
 
 body{
     margin: 0px;
-    background-color: rgb(15, 15, 15);
-    color: rgb(212, 212, 212);
+    background-color: var(--preto-escuro);
+    color: var(--branco);
+    font-family: "Atkinson Hyperlegible Next", sans-serif;
 }
 
 body > *:not(nav){
     margin: 20px;
-    box-shadow: 0 0 6px rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 6px var(--escuro);
     border-radius: 20px;
-    background-color: rgb(20, 20, 20);
+    background-color: var(--escuro);
 }
 
 
@@ -18,20 +26,50 @@ body > *:not(nav) > *:not(nav){
     margin: 20px;
     
     border-radius: 20px;
-    background-color: rgb(20, 20, 20);
+    background-color: var(--escuro);
 }
 
 nav{
+    position: fixed;
+    box-sizing: border-box;
+    width: auto;
+    top: 0px;
+    left:20px;
+    right: 20px;
     margin: 0px;
-    
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--escuro);
+    box-shadow: 0 0 6px var(--p);
+
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
 }
 
 nav > p{
     margin:0px;
 }
 
+body > header{
+    margin-top: 80px;
+}
+
+nav > *{
+    border-radius: 10px;
+    padding: 10px;
+    color: var(--branco);
+    text-decoration: none;
+}
+
+nav > *:hover{
+    background-color: rgba(212, 212, 212, 0.03);
+    box-shadow: 0 0 6px rgba(212, 212, 212, 0.03);
+    color: white;
+}
+
 header{
-    
+
 }
 
 main{
@@ -40,8 +78,29 @@ main{
 
 footer{
     height: 70px;
+    display:flex;
+    justify-content: center;
+}
+
+body > footer{
+    margin-bottom: 0px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
 }
 
 p{
     padding: 10px;
+}
+
+.principal{
+    background-color: rgba(255, 130, 0, 0.01);
+    box-shadow: 0 0 10px rgba(255, 130, 0, 0.01);
+    color: rgb(255, 130, 0);
+}
+
+.principal:hover{
+    background-color: rgba(255, 200, 0, 0.05);
+    box-shadow: 0 0 10px rgba(255, 200, 0, 0.05);
+    color: rgb(255, 200, 0);
+
 }
