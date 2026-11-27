@@ -1,0 +1,47 @@
+
+
+body{
+    margin: 0px;
+    background-color: rgb(15, 15, 15);
+    color: rgb(212, 212, 212);
+}
+
+body > *:not(nav){
+    margin: 20px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    background-color: rgb(20, 20, 20);
+}
+
+
+body > *:not(nav) > *:not(nav){
+    margin: 20px;
+    
+    border-radius: 20px;
+    background-color: rgb(20, 20, 20);
+}
+
+nav{
+    margin: 0px;
+    
+}
+
+nav > p{
+    margin:0px;
+}
+
+header{
+    
+}
+
+main{
+    height: 100vh;
+}
+
+footer{
+    height: 70px;
+}
+
+p{
+    padding: 10px;
+}
