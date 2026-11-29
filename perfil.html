@@ -1,17 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
-        header{
-            cursor:pointer;
+        header {
+            cursor: pointer;
+        }
+
+        .grid {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .grid-grupo {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .grid-img {
+            display: block;
+            width: 100%;
+            max-width: 360px;
+            height: 360px;
+            margin-inline: auto;
+            border-radius: 16px;
+            object-fit: cover;
+            object-position: center 35%;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(255, 130, 0, 0.08);
+        }
+
+        th,
+        td {
+            height: 44px;
+            padding: 8px 10px;
+            border: 1px solid rgba(255, 130, 0, 0.12);
+            text-align: center;
+        }
+
+        th {
+            background-color: rgb(15, 15, 15);
+            color: rgb(255, 130, 0);
+            font-weight: 600;
+        }
+
+        caption h2 {
+            margin: 10px 0 16px;
+            color: rgb(190, 190, 190);
+        }
+
+        thead th {
+            background-color: rgb(15, 15, 15);
+        }
+
+        tbody th {
+            background-color: rgba(255, 130, 0, 0.03);
+        }
+
+        tbody td {
+            background-color: rgba(20, 20, 20, 0.35);
+        }
+
+        tbody tr:hover td,
+        tbody tr:hover th {
+            background-color: rgba(255, 130, 0, 0.12);
+        }
+
+        .Intervalo{
+            font-weight: 500;
+            color: rgb(185, 210, 220);
+        }
+
+        @media (max-width: 700px) {
+            body > *:not(nav) {
+                margin: 10px;
+            }
+
+            nav {
+                left: 10px;
+                right: 10px;
+            }
+
+            body > header {
+                height: 35vh;
+                margin-top: 70px;
+            }
+
+            main {
+                padding: 20px 12px;
+            }
+
+            .grid {
+                flex-direction: column;
+            }
+
+            .grid-img {
+                height: 280px;
+            }
+
+            .table-wrapper {
+                overflow-x: auto;
+            }
+
+            th,
+            td {
+                height: 38px;
+                padding: 6px;
+                font-size: 14px;
+            }
         }
     </style>
+    <script src="javascript.js" defer></script>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Assets/Perfil.webp" type="image/webp">
     <title>Sobre mim</title>
 </head>
+
 <body>
 
     <nav>
@@ -30,31 +144,127 @@
 
     <main>
 
-        <article>
-            <h2>Sobre Mim</h2>
-            <p>Sou estudante de Engenharia de Software e formado como Técnico em Informática. Tenho interesse pela área de tecnologia, especialmente pelo desenvolvimento de software, pela resolução de problemas e pela exploração de ferramentas e tecnologias que permitam construir soluções.</p>
-            <p>Minha formação técnica proporcionou contato com diferentes áreas da informática, incluindo montagem, instalação e manutenção de computadores, configuração de redes, utilização de servidores e desenvolvimento de aplicações. Atualmente, continuo ampliando meus conhecimentos por meio dos estudos acadêmicos, de projetos pessoais e da experimentação com diferentes ferramentas e linguagens de programação.</p>
-            <p>Durante minha trajetória, desenvolvi interesse não apenas pela utilização das tecnologias, mas também pela compreensão de seu funcionamento. Gosto de investigar problemas, entender como diferentes componentes se relacionam e testar abordagens distintas para encontrar soluções. Esse interesse também se estende aos sistemas operacionais, às ferramentas de desenvolvimento e à exploração de ambientes Linux.</p>
-            <p>Considero o aprendizado contínuo uma parte importante da minha trajetória. Procuro transformar o conhecimento adquirido em experiências práticas, seja por meio de projetos, exercícios acadêmicos ou experimentações independentes. Acredito que compreender os fundamentos por trás das ferramentas utilizadas é tão importante quanto aprender a utilizá-las.</p>
+        <article class="grid">
+            <div class="grid-grupo">
+                <h2>Sobre Mim</h2>
+                <p>Sou estudante de Engenharia de Software e formado como Técnico em Informática. Tenho interesse pela
+                    área de tecnologia, especialmente pelo desenvolvimento de software, pela resolução de problemas e
+                    pela exploração de ferramentas e tecnologias que permitam construir soluções.</p>
+                <p>Minha formação técnica proporcionou contato com diferentes áreas da informática, incluindo montagem,
+                    instalação e manutenção de computadores, configuração de redes, utilização de servidores e
+                    desenvolvimento de aplicações. Atualmente, continuo ampliando meus conhecimentos por meio dos
+                    estudos acadêmicos, de projetos pessoais e da experimentação com diferentes ferramentas e linguagens
+                    de programação.</p>
+                <p>Durante minha trajetória, desenvolvi interesse não apenas pela utilização das tecnologias, mas também
+                    pela compreensão de seu funcionamento. Gosto de investigar problemas, entender como diferentes
+                    componentes se relacionam e testar abordagens distintas para encontrar soluções. Esse interesse
+                    também se estende aos sistemas operacionais, às ferramentas de desenvolvimento e à exploração de
+                    ambientes Linux.</p>
+                <p>Considero o aprendizado contínuo uma parte importante da minha trajetória. Procuro transformar o
+                    conhecimento adquirido em experiências práticas, seja por meio de projetos, exercícios acadêmicos ou
+                    experimentações independentes. Acredito que compreender os fundamentos por trás das ferramentas
+                    utilizadas é tão importante quanto aprender a utilizá-las.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/eu-mei-edit.png" alt="">
+            </div>
         </article>
 
         <article>
             <h2>Experiências</h2>
 
+            <p>Minha experiência na área de tecnologia foi construída principalmente por meio da formação técnica, dos
+                estudos acadêmicos, de atividades práticas e do desenvolvimento de projetos pessoais. Ao longo dessa
+                trajetória, tive contato com diferentes campos da informática, desenvolvendo uma compreensão mais ampla
+                dos sistemas, ferramentas e processos envolvidos na área.</p>
+            <p>Durante minha formação como Técnico em Informática, concluí uma trajetória formativa de 1.200 horas, com
+                qualificações relacionadas à manutenção de computadores, instalação de hardware e software e
+                desenvolvimento de competências em informática. Nesse período, participei de atividades envolvendo
+                montagem de equipamentos, identificação de componentes, instalação de sistemas e programas e
+                procedimentos de manutenção.</p>
+            <p>A formação também proporcionou contato com fundamentos de redes de computadores, configuração de
+                ambientes e utilização de servidores. Além disso, tive experiências relacionadas ao desenvolvimento e à
+                implementação de aplicações, ampliando minha compreensão sobre programação e construção de soluções
+                computacionais.</p>
+            <p>Atualmente, minha graduação em Engenharia de Software representa a continuidade desse percurso. Tenho
+                aprofundado conhecimentos em programação, além de conteúdos relacionados à modelagem UML, especificação
+                de casos de uso e documentação de requisitos.</p>
+            <p>Fora das atividades acadêmicas, dedico parte dos meus estudos à exploração de ambientes Linux,
+                ferramentas de desenvolvimento e linguagens de programação. Utilizo o Linux Mint como ambiente de
+                trabalho e tenho experimentado configurações do sistema, administração pelo terminal, gerenciamento de
+                serviços, acesso remoto por SSH e execução de servidores.</p>
+            <p>Também mantenho interesse pela exploração de diferentes linguagens e ferramentas, incluindo Java,
+                GDScript, Lua, C# e Rust. Essa experimentação permite conhecer diferentes abordagens de desenvolvimento
+                e ampliar minha familiaridade com tecnologias utilizadas na construção de software.</p>
+            <p>Minha trajetória ainda está em desenvolvimento, e reconheço que existem diversas áreas nas quais desejo
+                aprofundar meus conhecimentos. Por isso, considero cada projeto, atividade prática e experiência de
+                aprendizado uma oportunidade de fortalecer minha base técnica e ampliar minha compreensão sobre
+                tecnologia.</p>
+            <p>Busco continuar desenvolvendo minhas competências, adquirir experiência prática e encontrar oportunidades
+                que contribuam para minha evolução profissional na área de software e tecnologia.</p>
+
         </article>
 
+        <article>
+            <div class="table-wrapper">
+                <table>
+    <caption>
+        <h2>Forma que eu gostaria de trabalhar</h2>
+    </caption>
+
+    <thead>
+        <tr>
+            <th colspan="5">Escala de trabalho 4x3</th>
+        </tr>
+        <tr>
+            <th scope="col">Horário</th>
+            <th scope="col">Terça</th>
+            <th scope="col">Quarta</th>
+            <th scope="col">Quinta</th>
+            <th scope="col">Sexta</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th scope="row">09:30 - 13:30</th>
+            <td>Trabalho</td>
+            <td>Trabalho</td>
+            <td>Trabalho</td>
+            <td>Trabalho</td>
+        </tr>
+        <tr>
+            <th scope="row">13:30 - 14:30</th>
+            <td class="Intervalo">Intervalo</td>
+            <td class="Intervalo">Intervalo</td>
+            <td class="Intervalo">Intervalo</td>
+            <td class="Intervalo">Intervalo</td>
+        </tr>
+        <tr>
+            <th scope="row">14:30 - 18:30</th>
+            <td>Trabalho</td>
+            <td>Trabalho</td>
+            <td>Trabalho</td>
+            <td>Trabalho</td>
+        </tr>
+    </tbody>
+                </table>
+            </div>
+
+        </article>
 
     </main>
 
     <footer>
         <p>Feito por Danilo</p>
     </footer>
-    
+
     <script>
-            document.querySelector("header").onclick = () => {
+        document.querySelector("header").onclick = () => {
             const img = document.querySelector(".h-img");
             img.src = img.src.includes("Grupo-desenvolvimento02") ? "Assets/Grupo-desenvolvimento.jpg" : "Assets/Grupo-desenvolvimento02.jpg";
         };
     </script>
 </body>
+
 </html>

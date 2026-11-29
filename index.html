@@ -6,6 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <style>
         .grid{
             display: flex;
@@ -27,6 +28,7 @@
             border-radius: 16px;
             object-fit: cover;
             object-position: center 35%;
+            cursor: pointer;
         }
 
         .cards{
@@ -39,6 +41,17 @@
             display: flex;
             position: relative;
             gap: 12px;
+            padding: 2px;
+        }
+
+        .card:hover{
+            border-radius: 20px;
+            box-shadow: 0 0 10px rgba(255, 166, 0, 0.1);
+            
+        }
+
+        .card-group{
+            padding: 10px;
         }
 
         .card-group:first-child{position: absolute; inset: 0 35% 0 0; overflow: hidden}
@@ -87,6 +100,43 @@
             cursor: pointer;
         }
 
+
+        .links {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 110px;
+            height: 110px;
+
+            color: var(--branco);
+            font-size: 70px;
+            text-decoration: none;
+
+            border-radius: 12px;
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+
+        .links a:hover {
+            color: rgb(255, 130, 0);
+            background-color: rgba(255, 130, 0, 0.08);
+            box-shadow: 0 0 12px rgba(255, 130, 0, 0.08);
+            transform: translateY(-3px);
+        }
+
+        .links a:focus-visible {
+            outline: 2px solid rgb(255, 130, 0);
+            outline-offset: 3px;
+        }
+
         @media (max-width: 700px) {
             .grid {
                 flex-direction: column;
@@ -104,8 +154,8 @@
             }
 
         }
-        
     </style>
+    <script src="javascript.js" defer></script>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Assets/Inicio.webp" type="image/webp">
     <title>Portfolio</title>
@@ -175,7 +225,7 @@
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Perfil.webp" alt="">
+                        <img src="Assets/Arandu.png" alt="">
                     </div>
                 </div>
                 <div class="card">
@@ -185,43 +235,43 @@
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Perfil.webp" alt="">
+                        <img src="Assets/Natan.png" alt="">
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-group">
-                        <h3>X</h3>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                        <h3>Web Ficha</h3>
+                        <p>Uma re-implementação da ficha de um RPG em versão Web, com compatibilidade de fichas em PDF, para importar, exportar e de certa forma, editar.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Perfil.webp" alt="">
+                        <img src="Assets/emblema.png" alt="">
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-group">
-                        <h3>X</h3>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                        <h3>Miny text</h3>
+                        <p>Uma re-escrita do projeto Mini text em Rust, com tradução e adição de novas funcionalidades como esconder menus.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Perfil.webp" alt="">
+                        <img src="Assets/Mini-text.jxl" alt="">
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-group">
-                        <h3>X</h3>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                        <h3>Mini-IDE Lua</h3>
+                        <p>A criação de um pequeno ambiente de edição de código para a linguagem Lua, consegue executar, armazenar e gerenciar projetinhos.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Perfil.webp" alt="">
+                        <img src="Assets/Lua.png" alt="">
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-group">
-                        <h3>X</h3>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                        <h3>Personagens</h3>
+                        <p>Um projeto para a criação de personagens de RPG com pre-sets definidos possibilitando importação e exportação de personagens.</p>
                     </div>
 
                     <div class="card-group">
@@ -233,7 +283,14 @@
 
         <article>
             <h2>Links</h2>
-            
+            <div class="links">
+                <a href="https://github.com/danilo-jesus-unifil" target="_blank"><i class="bi bi-github"></i></a>
+                <a href="https://br.linkedin.com/in/danilo-cardoso-de-jesus-ab2a723bb" target="_blank"><i class="bi bi-linkedin"></i></a>
+                <a href="https://wa.me/5543956039607" target="_blank"><i class="bi bi-whatsapp"></i></a>
+                <a href="mailto:danilojesus@gmail.com" target="_blank"><i class="bi bi-envelope-at"></i></a>
+                <a href="projetos.html"><i class="bi bi-code-slash"></i></a>
+                <a href="perfil.html"><i class="bi bi-person"></i></a>
+            </div>
         </article>
 
 
@@ -248,6 +305,7 @@
             const img = document.querySelector(".h-img");
             img.src = img.src.includes("Formatura") ? "Assets/Londrinense-T1.jpg" : "Assets/Londrinense-Formatura-T1.jpg";
         };
+
     </script>
 </body>
 </html>
