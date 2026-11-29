@@ -4,8 +4,108 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <style>
+        .grid{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .grid-grupo{
+            flex: 1;
+            min-width: 0;
+        }
+
+        .grid-img{
+            display: block;
+            width: 100%;
+            max-width: 360px;
+            height: 360px;
+            margin-inline: auto;
+            border-radius: 16px;
+            object-fit: cover;
+            object-position: center 35%;
+        }
+
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(3, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .card{
+            display: flex;
+            position: relative;
+            gap: 12px;
+        }
+
+        .card-group:first-child{position: absolute; inset: 0 35% 0 0; overflow: hidden}
+        .card-group:last-child{width: 35%; aspect-ratio: 1; margin-left: auto}
+
+        .card img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .card h3{
+            margin: 8px 0;
+        }
+
+        .card p{
+            margin: 0;
+        }
+        
+        .botao{
+            border-radius: 10px;
+            padding: 10px;
+            color: var(--branco);
+            text-decoration: none;
+            z-index: 3;
+            font-weight: 400;
+            background-color: rgba(255, 130, 0, 0.01);
+            box-shadow: 0 0 10px rgba(255, 130, 0, 0.01);
+            color: rgb(255, 130, 0);
+            font-weight: 500;
+        }
+
+        .botao:hover{
+            background-color: rgba(212, 212, 212, 0.03);
+            box-shadow: 0 0 6px rgba(212, 212, 212, 0.03);
+            color: white;
+            font-weight: 500;
+            background-color: rgba(255, 200, 0, 0.05);
+            box-shadow: 0 0 10px rgba(255, 200, 0, 0.05);
+            color: rgb(255, 200, 0);
+            font-weight: 600;
+        }
+
+        header:hover{
+            cursor: pointer;
+        }
+
+        @media (max-width: 700px) {
+            .grid {
+                flex-direction: column;
+            }
+
+            .grid-img {
+                max-width: 280px;
+                height: 280px;
+            }
+
+            .cards{
+                display: grid;
+                grid-template-columns: repeat(1, minmax(200px, 1fr));
+                gap: 16px;
+            }
+
+        }
+        
+    </style>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Assets/Inicio.webp" type="image/webp">
     <title>Portfolio</title>
@@ -20,20 +120,134 @@
 
 
     <header>
-        <h1>Meo site</h1>
-        <p>Site denso</p>
+        <img class="h-img" src="Assets/Londrinense-Formatura-T1.jpg" alt="">
+        <div class="h-text">
+            <h1>Danilo Jesus</h1>
+            <p>Estudante de Engenharia de software e monitor do londrinense tech.</p>
+        </div>
     </header>
     
     <main>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto sit quasi culpa rerum accusamus. Rerum itaque sunt atque, at voluptatibus laborum recusandae cumque et consequuntur ullam maxime saepe quia dicta.</p>
+        <article class="grid">
+            <div class="grid-grupo">
+                <h2>Eu sou Danilo Jesus</h2>
+                <p>Sou estudante de Engenharia de Software e formado como Técnico em Informática. Tenho interesse pelo desenvolvimento de software, pela resolução de problemas e pela exploração de tecnologias.</p>
+                <p>Minha formação proporcionou contato com manutenção de computadores, redes, servidores e desenvolvimento de aplicações. Atualmente, continuo ampliando meus conhecimentos por meio da graduação, de estudos independentes e de projetos pessoais.</p>
+                <p>Gosto de compreender como as tecnologias funcionam, investigar problemas e transformar conhecimentos em soluções práticas.</p>
+                <a class="botao" href="perfil.html">Confira!</a>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/eu-mei-edit.png" alt="">
+            </div>
+        </article>
+
+        <article>
+            <h2>Hard Skills e Soft Skills</h2>
+            <div class="grid">
+                <div class="grid-grupo">
+                    <h3>Hard Skills</h3>
+                    <ul>
+                        <li>Sistemas Linux: configuração, manutenção, administração por terminal e gerenciamento de serviços.</li>
+                        <li>Engenharia de Software: UML, especificação de casos de uso e documentação de requisitos.</li>
+                        <li>Redes e servidores: fundamentos de redes e configuração de serviços</li>
+                        <li>Manutenção de computadores: montagem, instalação e diagnóstico de hardware e software.</li>
+                    </ul>
+                </div>
+                <div class="grid-grupo">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Aprendizado contínuo: interesse em adquirir e aprimorar conhecimentos.</li>
+                        <li>Curiosidade tecnológica: iniciativa para explorar ferramentas e tecnologias.</li>
+                        <li>Autonomia: disposição para pesquisar e experimentar independentemente.</li>
+                        <li>Adaptabilidade: facilidade para aprender diferentes ferramentas e métodos.</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <article>
+            <h2><a href="projetos.html" class="botao">Projetos</a></h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-group">
+                        <h3>Arandu</h3>
+                        <p>Jogo 2D isométrico com temática de biblioteca e referências à cultura Guarani, desenvolvido com Godot.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-group">
+                        <h3>Natan Renner</h3>
+                        <p>Bot para Discord para o gerenciamento de personagens em RPG de mesa, atualmente em estágio Beta.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-group">
+                        <h3>X</h3>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-group">
+                        <h3>X</h3>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-group">
+                        <h3>X</h3>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-group">
+                        <h3>X</h3>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem distinctio est dicta facilis minima alias? Labore, ex cumque. Ullam excepturi illum rerum dicta voluptate ducimus quisquam repellendus asperiores possimus maiores?</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article>
+            <h2>Links</h2>
+            
+        </article>
 
 
     </main>
 
     <footer>
-        <p>Feito por</p>
+        <p>Feito por Danilo</p>
 
     </footer>
-    
+    <script>
+        document.querySelector("header").onclick = () => {
+            const img = document.querySelector(".h-img");
+            img.src = img.src.includes("Formatura") ? "Assets/Londrinense-T1.jpg" : "Assets/Londrinense-Formatura-T1.jpg";
+        };
+    </script>
 </body>
 </html>

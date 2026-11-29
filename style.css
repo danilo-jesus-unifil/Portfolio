@@ -21,16 +21,17 @@ body > *:not(nav){
     background-color: var(--escuro);
 }
 
-
-body > *:not(nav) > *:not(nav){
+/*
+body > *:not(nav) > *:not(nav,){
     margin: 20px;
     
     border-radius: 20px;
     background-color: var(--escuro);
-}
+} */
 
 nav{
     position: fixed;
+    z-index: 100;
     box-sizing: border-box;
     width: auto;
     top: 0px;
@@ -53,6 +54,12 @@ nav > p{
 
 body > header{
     margin-top: 80px;
+    position: relative;
+    height: 50vh;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 25px;
+    background: linear-gradient(135deg, var(--escuro), rgb(35, 35, 35));
 }
 
 nav > *{
@@ -60,21 +67,27 @@ nav > *{
     padding: 10px;
     color: var(--branco);
     text-decoration: none;
+    z-index: 3;
+    font-weight: 400;
 }
 
 nav > *:hover{
     background-color: rgba(212, 212, 212, 0.03);
     box-shadow: 0 0 6px rgba(212, 212, 212, 0.03);
     color: white;
+    font-weight: 500;
 }
 
-header{
-
+header > *{
+    margin-top: 0px;
 }
 
 main{
-    height: 100vh;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 40px;
 }
+
 
 footer{
     height: 70px;
@@ -88,19 +101,87 @@ body > footer{
     border-bottom-right-radius: 0px;
 }
 
+article{
+    border-top: 2px solid rgba(255, 130, 0, 0.1);
+    border-bottom: 2px solid rgba(228, 130, 0, 0.1);
+    border-radius: 20px;
+    padding: 5px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-shadow: 0 0 10px rgba(255, 130, 0, 0.05);
+    margin-bottom: 50px;
+}
+
+article:hover{
+    border-top: 2px solid rgba(255, 130, 0, 0.2);
+    border-bottom: 2px solid rgba(228, 130, 0, 0.2);
+    border-radius: 20px;
+    padding: 5px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-shadow: 0 0 15px rgba(255, 130, 0, 0.1);
+}
+
+article > *{
+    padding: 5px;
+    margin: 0px;
+}
+
 p{
-    padding: 10px;
 }
 
 .principal{
     background-color: rgba(255, 130, 0, 0.01);
     box-shadow: 0 0 10px rgba(255, 130, 0, 0.01);
     color: rgb(255, 130, 0);
+    font-weight: 500;
 }
 
 .principal:hover{
     background-color: rgba(255, 200, 0, 0.05);
     box-shadow: 0 0 10px rgba(255, 200, 0, 0.05);
     color: rgb(255, 200, 0);
+    font-weight: 600;
+}
 
+
+
+.h-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+}
+
+.h-text{
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 0;
+    padding: 15px 25px;
+    background: linear-gradient(
+        165deg,
+        rgba(0, 0, 0, 1) 1%,
+        rgba(0, 0, 0, 0.50) 40%,
+        rgba(0, 0, 0, 0.10) 100%
+    );
+}
+
+.h-text > *{
+    margin: 0;
+    background: transparent;
+}
+
+.h-text > h1{
+    margin-bottom: 8px;
+}
+
+.h-text > p{
+    max-width: 650px;
 }

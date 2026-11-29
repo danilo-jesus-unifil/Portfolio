@@ -3,6 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        header{
+            cursor:pointer;
+        }
+    </style>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Assets/Perfil.webp" type="image/webp">
     <title>Sobre mim</title>
@@ -16,17 +21,28 @@
     </nav>
 
     <header>
-        <h1>Lorem Ipsum </h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi vero repellat aut iste, sint omnis facilis, doloribus aliquid culpa, reiciendis magnam voluptates molestiae corrupti rerum voluptatem. Quod officiis est nostrum?</p>
+        <img class="h-img" src="Assets/Grupo-desenvolvimento.jpg" alt="">
+        <div class="h-text">
+            <h1>Sobre mim</h1>
+            <p>Conheça minha trajetória, meus interesses e minha formação na área de tecnologia!</p>
+        </div>
     </header>
 
     <main>
-        <h1>Dolor sit</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam exercitationem impedit voluptate sequi molestiae vero sunt numquam minus. Dignissimos praesentium unde repudiandae maiores tempore totam, error ipsa sit itaque et?</p>
-        <p>Pariatur dolorem quae ut minus autem magnam, temporibus tenetur doloribus blanditiis sequi illum debitis quam libero quo quaerat nulla nobis veritatis nostrum, eius consequatur! Magni qui a fugiat aut nesciunt.</p>
-        <p>Ab et excepturi, obcaecati atque iure pariatur itaque reiciendis. Delectus, dolore. Nostrum odio laboriosam cupiditate totam, molestiae sapiente accusamus quam id iusto veniam! Ducimus perferendis explicabo nihil quas esse dolores!</p>
-        <p>Molestias quaerat tenetur similique, rem a ea unde consequuntur recusandae consequatur dolores. Neque maxime iste, ea praesentium dolore iure aliquid perspiciatis velit vel molestiae quasi sed ut. Exercitationem, consectetur nihil.</p>
-        <p>Ullam tempora magni ratione dolorum alias aut repudiandae aperiam deserunt dolorem, animi, expedita enim. Doloremque tempore eligendi quae sit vel! At, quos. Sit, consequatur obcaecati. Rerum aliquam illo ut nemo?</p>
+
+        <article>
+            <h2>Sobre Mim</h2>
+            <p>Sou estudante de Engenharia de Software e formado como Técnico em Informática. Tenho interesse pela área de tecnologia, especialmente pelo desenvolvimento de software, pela resolução de problemas e pela exploração de ferramentas e tecnologias que permitam construir soluções.</p>
+            <p>Minha formação técnica proporcionou contato com diferentes áreas da informática, incluindo montagem, instalação e manutenção de computadores, configuração de redes, utilização de servidores e desenvolvimento de aplicações. Atualmente, continuo ampliando meus conhecimentos por meio dos estudos acadêmicos, de projetos pessoais e da experimentação com diferentes ferramentas e linguagens de programação.</p>
+            <p>Durante minha trajetória, desenvolvi interesse não apenas pela utilização das tecnologias, mas também pela compreensão de seu funcionamento. Gosto de investigar problemas, entender como diferentes componentes se relacionam e testar abordagens distintas para encontrar soluções. Esse interesse também se estende aos sistemas operacionais, às ferramentas de desenvolvimento e à exploração de ambientes Linux.</p>
+            <p>Considero o aprendizado contínuo uma parte importante da minha trajetória. Procuro transformar o conhecimento adquirido em experiências práticas, seja por meio de projetos, exercícios acadêmicos ou experimentações independentes. Acredito que compreender os fundamentos por trás das ferramentas utilizadas é tão importante quanto aprender a utilizá-las.</p>
+        </article>
+
+        <article>
+            <h2>Experiências</h2>
+
+        </article>
+
 
     </main>
 
@@ -34,5 +50,11 @@
         <p>Feito por Danilo</p>
     </footer>
     
+    <script>
+            document.querySelector("header").onclick = () => {
+            const img = document.querySelector(".h-img");
+            img.src = img.src.includes("Grupo-desenvolvimento02") ? "Assets/Grupo-desenvolvimento.jpg" : "Assets/Grupo-desenvolvimento02.jpg";
+        };
+    </script>
 </body>
 </html>
