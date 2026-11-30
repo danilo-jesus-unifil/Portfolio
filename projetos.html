@@ -1,10 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Assets/Projeto.webp" type="image/webp">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .grid-img{
+            cursor:default;
+        }
+
+        p > a{
+            text-decoration: none;
+            color: rgb(255, 130, 0);
+        }
+
+        article:hover p > a{
+            animation: brilho 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes brilho{
+            from{
+               color: rgb(255, 160, 60);
+               box-shadow: 0 0 5px rgb(255, 130, 0, 0.6);
+               border-radius: 10px;
+               padding: 3px;
+            }
+
+            to{
+                color: rgb(255, 130, 0);
+                margin: 3px;
+            }
+        }
+    </style>
+    
     <title>Projetos</title>
 </head>
 <body>
@@ -17,7 +46,7 @@
     </nav>
 
     <header>
-        <img class="h-img" src="Assets/Reuniao-01.jpg" alt="">
+        <img class="h-img" src="Assets/Reuniao-01.webp" alt="Foto em grupo, um membro abaixado, outro apenas em pé e outro apontando para um desenho com cara de surpreso">
         <div class="h-text">
             <h1>Meus Projetos</h1>
             <p>Confira meus projetos e atividades que desenvolvi estudando.</p>
@@ -25,12 +54,143 @@
     </header>
 
     <main>
-        <h1>Dolor sit</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam exercitationem impedit voluptate sequi molestiae vero sunt numquam minus. Dignissimos praesentium unde repudiandae maiores tempore totam, error ipsa sit itaque et?</p>
-        <p>Pariatur dolorem quae ut minus autem magnam, temporibus tenetur doloribus blanditiis sequi illum debitis quam libero quo quaerat nulla nobis veritatis nostrum, eius consequatur! Magni qui a fugiat aut nesciunt.</p>
-        <p>Ab et excepturi, obcaecati atque iure pariatur itaque reiciendis. Delectus, dolore. Nostrum odio laboriosam cupiditate totam, molestiae sapiente accusamus quam id iusto veniam! Ducimus perferendis explicabo nihil quas esse dolores!</p>
-        <p>Molestias quaerat tenetur similique, rem a ea unde consequuntur recusandae consequatur dolores. Neque maxime iste, ea praesentium dolore iure aliquid perspiciatis velit vel molestiae quasi sed ut. Exercitationem, consectetur nihil.</p>
-        <p>Ullam tempora magni ratione dolorum alias aut repudiandae aperiam deserunt dolorem, animi, expedita enim. Doloremque tempore eligendi quae sit vel! At, quos. Sit, consequatur obcaecati. Rerum aliquam illo ut nemo?</p>
+       
+        <article>
+            <h2><a href="projetos.html" class="botao">Projetos</a></h2>
+            <div class="cards">
+                <div class="card arandu">
+                    <div class="card-group">
+                        <h3>Arandu</h3>
+                        <p>Jogo 2D isométrico com temática de biblioteca e referências à cultura Guarani, desenvolvido com Godot.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Arandu.webp" alt="Pixel art feita por Julia, uma especie de caixa com um pano laranja em cima representando um balcão">
+                    </div>
+                </div>
+                <div class="card natan">
+                    <div class="card-group">
+                        <h3>Natan Renner</h3>
+                        <p>Bot para Discord para o gerenciamento de personagens em RPG de mesa, atualmente em estágio Beta.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Natan.webp" alt="Imagem do Bot Natan Renner, um triangulo branco com farpas brancas em cada ponta circulado com azul">
+                    </div>
+                </div>
+                <div class="card web">
+                    <div class="card-group">
+                        <h3>Web Ficha</h3>
+                        <p>Uma re-implementação da ficha de um RPG em versão Web, com compatibilidade de fichas em PDF, para importar e exportar.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/emblema.webp" alt="Imagem do projeto Web Ficha, um cavaleiro em preto e branco">
+                    </div>
+                </div>
+                <div class="card mini">
+                    <div class="card-group">
+                        <h3>Miny text</h3>
+                        <p>Uma re-escrita do projeto Mini text em Rust, com tradução e adição de novas funcionalidades como esconder menus.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Mini-text.webp" alt="Icone do Mini Text, uma representação visual de um aplicativo generico e em cima dele um pequeno retangulo com coisas escritas nele">
+                    </div>
+                </div>
+                <div class="card lua">
+                    <div class="card-group">
+                        <h3>Mini-IDE Lua</h3>
+                        <p>A criação de um pequeno ambiente de edição de código para a linguagem Lua, possibilita gerenciar arquivos da Linguagem.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Lua.webp" alt="Icone da linguagem Lua, uma bola azul com escrita branca dizendo Lua">
+                    </div>
+                </div>
+                <div class="card perfil">
+                    <div class="card-group">
+                        <h3>Personagens</h3>
+                        <p>Um projeto para a criação de personagens de RPG com pre-sets definidos possibilitando importação e exportação de personagens.</p>
+                    </div>
+
+                    <div class="card-group">
+                        <img src="Assets/Perfil.webp" alt="Ilustração de um personagem simplificado, utilizando camisa de manga longa laranja, fundo azul, e cabelo até os ombros">
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article class="grid" id="arandu">
+            <div class="grid-grupo">
+                <h2>Arandu</h2>
+                <p><a href="https://github.com/danilo-jesus-unifil/Arandu" target="_blank">Arandu</a> é um projeto de jogo 2D com perspectiva isométrica, desenvolvido na Godot, cuja proposta envolve o incentivo à leitura por meio de uma experiência interativa ambientada em uma biblioteca. O projeto incorpora referências à cestaria indígena Guarani, explorando elementos culturais em sua identidade visual e temática.</p>
+                <p>Seu desenvolvimento envolve a construção de cenários isométricos, organização de elementos visuais e experimentação com as ferramentas de criação de jogos da Godot. A proposta busca integrar entretenimento, leitura e valorização cultural em uma experiência digital.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/Arandu.webp" alt="Pixel art feita por Julia, uma especie de caixa com um pano laranja em cima representando um balcão">
+            </div>
+        </article>
+
+        <article class="grid" id="natan">
+            <div class="grid-grupo">
+                <h2>Natan Renner</h2>
+                <p><a href="https://github.com/danilo-jesus-unifil/Renner-Natan_Discord-Bot" target="_blank">Natan Renner</a> é um bot para Discord desenvolvido para facilitar o gerenciamento de personagens e seus atributos em sessões de RPG de mesa. Sua proposta é simplificar o controle de recursos como vida, mana e estamina, substituindo anotações manuais por comandos diretamente na plataforma.</p>
+                <p>O bot permite criar personagens, alternar entre eles, consultar seus status, modificar atributos e visualizar um resumo das informações do personagem ativo. Cada jogador possui seus próprios personagens, que permanecem salvos e podem ser acessados em diferentes servidores onde o bot esteja presente.</p>
+                <p>O projeto busca tornar as sessões de RPG mais organizadas e dinâmicas, reduzindo interrupções relacionadas ao gerenciamento de atributos e permitindo que jogadores e mestres concentrem sua atenção na experiência de jogo.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/Natan.webp" alt="Imagem do Bot Natan Renner, um triangulo branco com farpas brancas em cada ponta circulado com azul">
+            </div>
+        </article>
+
+        <article class="grid" id="web">
+            <div class="grid-grupo">
+                <h2>Web Ficha</h2>
+                <p>Web Ficha é uma aplicação web desenvolvida para facilitar a edição e o gerenciamento de fichas de personagens de RPG de mesa. O projeto busca oferecer uma alternativa mais prática à edição direta de arquivos PDF, especialmente em dispositivos móveis, onde manipular documentos desse tipo pode ser inconveniente.</p>
+                <p>A aplicação permite importar fichas PDF de três modelos diferentes pertencentes ao mesmo sistema de RPG, convertendo suas informações para um formato editável dentro do site. Após as alterações, é possível exportar a ficha novamente em PDF ou utilizar um formato de texto estruturado, que também pode ser importado posteriormente.</p>
+                <p>As fichas são armazenadas diretamente no navegador, permitindo que o usuário retome suas edições sem precisar importar os documentos novamente. A aplicação também incorpora o material completo do sistema de RPG em PDF, facilitando a consulta às suas regras durante a utilização.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/emblema.webp" alt="">
+            </div>
+        </article>
+
+        <article class="grid" id="mini">
+            <div class="grid-grupo">
+                <h2>Miny Text</h2>
+                <p>Mini-Text é um editor de texto compacto, desenvolvido para facilitar a escrita, edição e manipulação de pequenos trechos de texto, oferecendo uma área de edição simples e de fácil acesso, sem os recursos e a complexidade de editores mais completos.</p>
+                <p>Originalmente desenvolvido em Python, o projeto foi posteriormente reescrito em Rust, recebendo a tradução da interface e novas funcionalidades, como a possibilidade de ocultar os menus e consultar o tamanho atual da fonte. A reimplementação preserva a proposta original de simplicidade, enquanto amplia as opções de personalização e utilização do editor.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/Mini-text.webp" alt="">
+            </div>
+        </article>
+
+        <article class="grid" id="lua">
+            <div class="grid-grupo">
+                <h2>Mini-IDE Lua</h2>
+                <p>Mini-IDE Lua é um pequeno ambiente de desenvolvimento voltado à edição, organização e execução de arquivos na linguagem Lua. O projeto foi desenvolvido a partir do Vim, com adaptações que removem recursos considerados desnecessários, como temas e outras funcionalidades, buscando oferecer uma ferramenta mais enxuta e direcionada ao propósito da aplicação.</p>
+                <p>Ao iniciar, a aplicação apresenta uma listagem dos arquivos .lua disponíveis, permitindo selecionar um arquivo para edição ou execução, além de criar novos arquivos. Para executar um código selecionado, o programa sobrescreve o conteúdo de um arquivo main.lua, utilizado como ponto de entrada pelo binário da Sumneko, aproveitando o ambiente de execução e as bibliotecas disponibilizadas por ele.</p>
+                <p>Com aproximadamente 15 MB, o projeto busca oferecer um ambiente compacto e simplificado para trabalhar com Lua, reunindo edição e execução de código em uma única ferramenta.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/Lua.webp" alt="">
+            </div>
+        </article>
+
+        <article class="grid" id="perfil">
+            <div class="grid-grupo">
+                <h2>Personagens</h2>
+                <p>Personagens é um projeto conceitual voltado à criação e organização de personagens para RPG de mesa. A proposta é oferecer uma maneira simples de montar fichas utilizando presets predefinidos, que servem como ponto de partida para a criação de diferentes personagens.</p>
+                <p>A ferramenta permite personalizar as informações de cada personagem a partir dos modelos disponíveis, além de oferecer recursos de importação e exportação de fichas. Dessa forma, os personagens podem ser armazenados, compartilhados e reutilizados sem a necessidade de recriá-los manualmente.</p>
+                <p>O projeto busca centralizar a criação e o gerenciamento de personagens em um ambiente organizado, facilitando a preparação e a manutenção de fichas durante partidas de RPG.</p>
+            </div>
+            <div class="grid-grupo">
+                <img class="grid-img" src="Assets/Perfil.webp" alt="">
+            </div>
+        </article>
+
 
     </main>
 
@@ -38,6 +198,18 @@
         <p>Feito por Danilo</p>
     </footer>
     
+    <script src="javascript.js" defer>
+        const header = document.querySelector("header");
+        const img = document.querySelector(".h-img");
+        header.onclick = () => {
+            const mostrandoPokoyo = img.src.includes("Pokoyo");
+            img.src = mostrandoPokoyo ? "Assets/Reuniao-01.webp" : "Assets/Pokoyo.webp";
+            img.alt = mostrandoPokoyo
+                ? "Foto em grupo, um membro abaixado, outro apenas em pé e outro apontando para um desenho com cara de surpreso"
+                : "Uma ilustração artistica de um personagem redondo dizendo Reuniões muito obscuras";
+        };
+
+    </script>
     
 </body>
 </html>

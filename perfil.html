@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
@@ -81,7 +81,68 @@
             color: rgb(185, 210, 220);
         }
 
+        form {
+            display: grid;
+            gap: 10px;
+            width: 100%;
+            max-width: 650px;
+            margin-inline: auto;
+        }
+
+        form input,
+        form textarea {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid rgba(255, 130, 0, 0.2);
+            border-radius: 8px;
+            background-color: var(--preto-escuro);
+            color: var(--branco);
+            font: inherit;
+        }
+
+        form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        form input:focus-visible,
+        form textarea:focus-visible {
+            outline: 2px solid rgba(255, 130, 1, 0.7);
+            outline-offset: 2px;
+        }
+
+        form button {
+            justify-self: start;
+            border: 0;
+            border-radius: 10px;
+            padding: 10px;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        .contato, .contato:hover {
+            width: min(700px, 100%);
+            box-sizing: border-box;
+            margin-inline: auto;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .contato form {
+            width: 100%;
+            max-width: 700px;
+            box-sizing: border-box;
+            margin-inline: auto;
+        }
+
         @media (max-width: 700px) {
+            .contato,
+            .contato form {
+                width: 100%;
+                max-width: 100%;
+            }
+
             body > *:not(nav) {
                 margin: 10px;
             }
@@ -135,7 +196,7 @@
     </nav>
 
     <header>
-        <img class="h-img" src="Assets/Grupo-desenvolvimento.jpg" alt="">
+        <img class="h-img" src="Assets/Grupo-desenvolvimento.webp" alt="Foto em grupo do grupo e desenvolvimento numa sala de chão laranja e no fundo um quadro branco">
         <div class="h-text">
             <h1>Sobre mim</h1>
             <p>Conheça minha trajetória, meus interesses e minha formação na área de tecnologia!</p>
@@ -166,7 +227,7 @@
                     utilizadas é tão importante quanto aprender a utilizá-las.</p>
             </div>
             <div class="grid-grupo">
-                <img class="grid-img" src="Assets/eu-mei-edit.png" alt="">
+                <img class="grid-img" src="Assets/eu-mei-edit.webp" alt="Selfie do Danilo Jesus em tons de rosa, uma pessoa de 19 anos com camisa branca">
             </div>
         </article>
 
@@ -208,49 +269,64 @@
         <article>
             <div class="table-wrapper">
                 <table>
-    <caption>
-        <h2>Forma que eu gostaria de trabalhar</h2>
-    </caption>
+                    <caption>
+                        <h2>Forma que eu gostaria de trabalhar</h2>
+                    </caption>
 
-    <thead>
-        <tr>
-            <th colspan="5">Escala de trabalho 4x3</th>
-        </tr>
-        <tr>
-            <th scope="col">Horário</th>
-            <th scope="col">Terça</th>
-            <th scope="col">Quarta</th>
-            <th scope="col">Quinta</th>
-            <th scope="col">Sexta</th>
-        </tr>
-    </thead>
+                    <thead>
+                        <tr>
+                            <th colspan="5">Escala de trabalho 4x3</th>
+                        </tr>
+                        <tr>
+                            <th scope="col">Horário</th>
+                            <th scope="col">Terça</th>
+                            <th scope="col">Quarta</th>
+                            <th scope="col">Quinta</th>
+                            <th scope="col">Sexta</th>
+                        </tr>
+                    </thead>
 
-    <tbody>
-        <tr>
-            <th scope="row">09:30 - 13:30</th>
-            <td>Trabalho</td>
-            <td>Trabalho</td>
-            <td>Trabalho</td>
-            <td>Trabalho</td>
-        </tr>
-        <tr>
-            <th scope="row">13:30 - 14:30</th>
-            <td class="Intervalo">Intervalo</td>
-            <td class="Intervalo">Intervalo</td>
-            <td class="Intervalo">Intervalo</td>
-            <td class="Intervalo">Intervalo</td>
-        </tr>
-        <tr>
-            <th scope="row">14:30 - 18:30</th>
-            <td>Trabalho</td>
-            <td>Trabalho</td>
-            <td>Trabalho</td>
-            <td>Trabalho</td>
-        </tr>
-    </tbody>
+                    <tbody>
+                        <tr>
+                            <th scope="row">09:30 - 13:30</th>
+                            <td>Trabalho</td>
+                            <td>Trabalho</td>
+                            <td>Trabalho</td>
+                            <td>Trabalho</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">13:30 - 14:30</th>
+                            <td class="Intervalo">Intervalo</td>
+                            <td class="Intervalo">Intervalo</td>
+                            <td class="Intervalo">Intervalo</td>
+                            <td class="Intervalo">Intervalo</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">14:30 - 18:30</th>
+                            <td>Trabalho</td>
+                            <td>Trabalho</td>
+                            <td>Trabalho</td>
+                            <td>Trabalho</td>
+                        </tr>
+                    </tbody>
                 </table>
             </div>
+        </article>
 
+        <article class="contato">
+            <h2>Entre em contato!</h2>
+            <form>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+
+                <button class="principal" type="submit">Enviar mensagem</button>
+            </form>
         </article>
 
     </main>
@@ -262,7 +338,11 @@
     <script>
         document.querySelector("header").onclick = () => {
             const img = document.querySelector(".h-img");
-            img.src = img.src.includes("Grupo-desenvolvimento02") ? "Assets/Grupo-desenvolvimento.jpg" : "Assets/Grupo-desenvolvimento02.jpg";
+            const mostrandoFotoAlternativa = img.src.includes("Grupo-desenvolvimento02");
+            img.src = mostrandoFotoAlternativa ? "Assets/Grupo-desenvolvimento.webp" : "Assets/Grupo-desenvolvimento02.webp";
+            img.alt = mostrandoFotoAlternativa
+                ? "Foto em grupo do grupo e desenvolvimento numa sala de chão laranja e no fundo um quadro branco"
+                : "Foto em grupo com todos que vieram participar de uma reunião especial, com os alunos sentados num chão laranja e na frente algumas carteiras azuis e bancos laranjas";
         };
     </script>
 </body>

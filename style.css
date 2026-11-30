@@ -21,6 +21,10 @@ body > *:not(nav){
     background-color: var(--escuro);
 }
 
+article{
+    transition: all 0.1s ease 0.1s;
+}
+
 /*
 body > *:not(nav) > *:not(nav,){
     margin: 20px;
@@ -120,6 +124,7 @@ article:hover{
     padding-top: 20px;
     padding-bottom: 20px;
     box-shadow: 0 0 15px rgba(255, 130, 0, 0.1);
+
 }
 
 article > *{
@@ -128,6 +133,7 @@ article > *{
 }
 
 p{
+    text-align: justify;
 }
 
 .principal{
@@ -186,8 +192,127 @@ p{
     max-width: 650px;
 }
 
+.grid{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.grid-grupo{
+    flex: 1;
+    min-width: 0;
+}
+
+.grid-img{
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    height: 360px;
+    margin-inline: auto;
+    border-radius: 16px;
+    object-fit: cover;
+    object-position: center 35%;
+    cursor: pointer;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.card{
+    display: flex;
+    position: relative;
+    gap: 12px;
+    padding: 2px;
+    cursor:pointer;
+}
+
+.card:hover{
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(255, 166, 0, 0.1);
+}
+
+.card-group{
+    padding: 10px;
+}
+
+.card-group > p {
+    padding-right: 20px;
+}
+
+.card-group:first-child{position: absolute; inset: 0 35% 0 0; overflow: hidden}
+.card-group:last-child{width: 35%; aspect-ratio: 1; margin-left: auto}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    
+}
+
+.card h3{
+    margin: 8px 0;
+}
+
+.card p{
+    margin: 0;
+}
+
+.botao{
+    border-radius: 10px;
+    padding: 10px;
+    color: var(--branco);
+    text-decoration: none;
+    z-index: 3;
+    font-weight: 400;
+    background-color: rgba(255, 130, 0, 0.01);
+    box-shadow: 0 0 10px rgba(255, 130, 0, 0.01);
+    color: rgb(255, 130, 0);
+    font-weight: 500;
+}
+
+.botao:hover{
+    background-color: rgba(212, 212, 212, 0.03);
+    box-shadow: 0 0 6px rgba(212, 212, 212, 0.03);
+    color: white;
+    font-weight: 500;
+    background-color: rgba(255, 200, 0, 0.05);
+    box-shadow: 0 0 10px rgba(255, 200, 0, 0.05);
+    color: rgb(255, 200, 0);
+    font-weight: 600;
+}
+
+header:hover{
+    cursor: pointer;
+}
+
+#arandu, #web, #mini, #lua, #natan, #perfil {
+    scroll-margin-top: 130px;
+}
+
 @media (max-width: 700px) {
     main{
         padding: 0;
+    }
+
+    .grid {
+        flex-direction: column;
+    }
+
+    .grid-img {
+        max-width: 280px;
+        height: 280px;
+    }
+
+    .cards{
+        grid-template-columns: repeat(1, minmax(200px, 1fr));
+    }
+
+
+    .card-group > p {
+        padding-right: 10px;
     }
 }

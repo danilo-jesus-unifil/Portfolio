@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,100 +7,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src="javascript.js" defer></script>
+    <link rel="stylesheet" href="style.css">
     <style>
-        .grid{
-            display: flex;
-            align-items: center;
-            gap: 30px;
-        }
-
-        .grid-grupo{
-            flex: 1;
-            min-width: 0;
-        }
-
-        .grid-img{
-            display: block;
-            width: 100%;
-            max-width: 360px;
-            height: 360px;
-            margin-inline: auto;
-            border-radius: 16px;
-            object-fit: cover;
-            object-position: center 35%;
-            cursor: pointer;
-        }
-
-        .cards{
-            display: grid;
-            grid-template-columns: repeat(3, minmax(200px, 1fr));
-            gap: 16px;
-        }
-
-        .card{
-            display: flex;
-            position: relative;
-            gap: 12px;
-            padding: 2px;
-        }
-
-        .card:hover{
-            border-radius: 20px;
-            box-shadow: 0 0 10px rgba(255, 166, 0, 0.1);
-            
-        }
-
-        .card-group{
-            padding: 10px;
-        }
-
-        .card-group:first-child{position: absolute; inset: 0 35% 0 0; overflow: hidden}
-        .card-group:last-child{width: 35%; aspect-ratio: 1; margin-left: auto}
-
-        .card img{
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 12px;
-        }
-
-        .card h3{
-            margin: 8px 0;
-        }
-
-        .card p{
-            margin: 0;
-        }
-        
-        .botao{
-            border-radius: 10px;
-            padding: 10px;
-            color: var(--branco);
-            text-decoration: none;
-            z-index: 3;
-            font-weight: 400;
-            background-color: rgba(255, 130, 0, 0.01);
-            box-shadow: 0 0 10px rgba(255, 130, 0, 0.01);
-            color: rgb(255, 130, 0);
-            font-weight: 500;
-        }
-
-        .botao:hover{
-            background-color: rgba(212, 212, 212, 0.03);
-            box-shadow: 0 0 6px rgba(212, 212, 212, 0.03);
-            color: white;
-            font-weight: 500;
-            background-color: rgba(255, 200, 0, 0.05);
-            box-shadow: 0 0 10px rgba(255, 200, 0, 0.05);
-            color: rgb(255, 200, 0);
-            font-weight: 600;
-        }
-
-        header:hover{
-            cursor: pointer;
-        }
-
-
         .links {
             display: flex;
             align-items: center;
@@ -113,14 +22,11 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-
             width: 110px;
             height: 110px;
-
             color: var(--branco);
             font-size: 70px;
             text-decoration: none;
-
             border-radius: 12px;
             background-color: rgba(255, 255, 255, 0.02);
         }
@@ -136,27 +42,7 @@
             outline: 2px solid rgb(255, 130, 0);
             outline-offset: 3px;
         }
-
-        @media (max-width: 700px) {
-            .grid {
-                flex-direction: column;
-            }
-
-            .grid-img {
-                max-width: 280px;
-                height: 280px;
-            }
-
-            .cards{
-                display: grid;
-                grid-template-columns: repeat(1, minmax(200px, 1fr));
-                gap: 16px;
-            }
-
-        }
     </style>
-    <script src="javascript.js" defer></script>
-    <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Assets/Inicio.webp" type="image/webp">
     <title>Portfolio</title>
 </head>
@@ -170,7 +56,7 @@
 
 
     <header>
-        <img class="h-img" src="Assets/Londrinense-Formatura-T1.jpg" alt="">
+        <img class="h-img" src="Assets/Londrinense-Formatura-T1.webp" alt="Foto da formatura do Londrinense Tech, Alunos de reunindo parar tirar uma foto enquanto seguram o seu certificado de conclusão de curso">
         <div class="h-text">
             <h1>Danilo Jesus</h1>
             <p>Estudante de Engenharia de software e monitor do londrinense tech.</p>
@@ -187,7 +73,7 @@
                 <a class="botao" href="perfil.html">Confira!</a>
             </div>
             <div class="grid-grupo">
-                <img class="grid-img" src="Assets/eu-mei-edit.png" alt="">
+                <img class="grid-img" src="Assets/eu-mei-edit.webp" alt="Selfie do Danilo Jesus em tons de rosa, uma pessoa de 19 anos com camisa branca">
             </div>
         </article>
 
@@ -218,64 +104,64 @@
         <article>
             <h2><a href="projetos.html" class="botao">Projetos</a></h2>
             <div class="cards">
-                <div class="card">
+                <div class="card arandu">
                     <div class="card-group">
                         <h3>Arandu</h3>
                         <p>Jogo 2D isométrico com temática de biblioteca e referências à cultura Guarani, desenvolvido com Godot.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Arandu.png" alt="">
+                        <img src="Assets/Arandu.webp" alt="Pixel art feita por Julia, uma especie de caixa com um pano laranja em cima representando um balcão">
                     </div>
                 </div>
-                <div class="card">
+                <div class="card natan">
                     <div class="card-group">
                         <h3>Natan Renner</h3>
                         <p>Bot para Discord para o gerenciamento de personagens em RPG de mesa, atualmente em estágio Beta.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Natan.png" alt="">
+                        <img src="Assets/Natan.webp" alt="Imagem do Bot Natan Renner, um triangulo branco com farpas brancas em cada ponta circulado com azul">
                     </div>
                 </div>
-                <div class="card">
+                <div class="card web">
                     <div class="card-group">
                         <h3>Web Ficha</h3>
-                        <p>Uma re-implementação da ficha de um RPG em versão Web, com compatibilidade de fichas em PDF, para importar, exportar e de certa forma, editar.</p>
+                        <p>Uma re-implementação da ficha de um RPG em versão Web, com compatibilidade de fichas em PDF, para importar e exportar.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/emblema.png" alt="">
+                        <img src="Assets/emblema.webp" alt="Imagem do projeto Web Ficha, um cavaleiro em preto e branco">
                     </div>
                 </div>
-                <div class="card">
+                <div class="card mini">
                     <div class="card-group">
                         <h3>Miny text</h3>
                         <p>Uma re-escrita do projeto Mini text em Rust, com tradução e adição de novas funcionalidades como esconder menus.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Mini-text.jxl" alt="">
+                        <img src="Assets/Mini-text.webp" alt="Icone do Mini Text, uma representação visual de um aplicativo generico e em cima dele um pequeno retangulo com coisas escritas nele">
                     </div>
-                </div>
-                <div class="card">
+                </div>  
+                <div class="card lua">
                     <div class="card-group">
                         <h3>Mini-IDE Lua</h3>
-                        <p>A criação de um pequeno ambiente de edição de código para a linguagem Lua, consegue executar, armazenar e gerenciar projetinhos.</p>
+                        <p>A criação de um pequeno ambiente de edição de código para a linguagem Lua, possibilita gerenciar arquivos da Linguagem.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Lua.png" alt="">
+                        <img src="Assets/Lua.webp" alt="Icone da linguagem Lua, uma bola azul com escrita branca dizendo Lua">
                     </div>
                 </div>
-                <div class="card">
+                <div class="card perfil">
                     <div class="card-group">
                         <h3>Personagens</h3>
                         <p>Um projeto para a criação de personagens de RPG com pre-sets definidos possibilitando importação e exportação de personagens.</p>
                     </div>
 
                     <div class="card-group">
-                        <img src="Assets/Perfil.webp" alt="">
+                        <img src="Assets/Perfil.webp" alt="Ilustração de um personagem simplificado, utilizando camisa de manga longa laranja, fundo azul, e cabelo até os ombros">
                     </div>
                 </div>
             </div>
@@ -298,12 +184,17 @@
 
     <footer>
         <p>Feito por Danilo</p>
-
     </footer>
     <script>
         document.querySelector("header").onclick = () => {
             const img = document.querySelector(".h-img");
-            img.src = img.src.includes("Formatura") ? "Assets/Londrinense-T1.jpg" : "Assets/Londrinense-Formatura-T1.jpg";
+            const mostrandoFotoAlternativa = img.src.includes("Londrinense-T1");
+            img.src = mostrandoFotoAlternativa
+                ? "Assets/Londrinense-Formatura-T1.webp"
+                : "Assets/Londrinense-T1.webp";
+            img.alt = mostrandoFotoAlternativa
+                ? "Foto da formatura do Londrinense Tech, Alunos de reunindo parar tirar uma foto enquanto seguram o seu certificado de conclusão de curso"
+                : "Foto dos estudantes do Londrinense Tech turma 1 reunidos na escadaria para uma foto conjunta";
         };
 
     </script>
